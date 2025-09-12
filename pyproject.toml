@@ -1,7 +1,7 @@
 [project]
 name = "ComfyUI-Image-Combiner"
 description = "A ComfyUI custom node for combining and stitching multiple images with flexible layouts including horizontal, vertical, and 2x2 grid arrangements."
-version = "1.0.0"
+version = "1.0.1"
 license = "MIT"
 authors = [
     {name = "ISK", email = "labor@integraskin.de"}
