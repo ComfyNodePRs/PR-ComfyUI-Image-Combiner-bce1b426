@@ -15,8 +15,8 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/YOUR_GITHUB_USERNAME/ComfyUI-Image-Combiner"
-Homepage = "https://github.com/YOUR_GITHUB_USERNAME/ComfyUI-Image-Combiner"
+Repository = "https://github.com/ISK-VAGR/ComfyUI-Image-Combiner"
+Homepage = "https://github.com/ISK-VAGR/ComfyUI-Image-Combiner"
 #  Used by Comfy Registry https://registry.comfy.org
 
 [tool.comfy]
