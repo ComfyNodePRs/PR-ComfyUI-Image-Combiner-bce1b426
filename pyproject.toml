@@ -1,17 +1,28 @@
 [project]
-name = ""
-description = ""
+name = "ComfyUI-Image-Combiner"
+description = "A ComfyUI custom node for combining and stitching multiple images with flexible layouts including horizontal, vertical, and 2x2 grid arrangements."
 version = "1.0.0"
-license = "LICENSE"
+license = "MIT"
+authors = [
+    {name = "ISK", email = "labor@integraskin.de"}
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "torch",
+    "Pillow",
+    "numpy"
+]
 
 [project.urls]
-Repository = ""
+Repository = "https://github.com/YOUR_GITHUB_USERNAME/ComfyUI-Image-Combiner"
+Homepage = "https://github.com/YOUR_GITHUB_USERNAME/ComfyUI-Image-Combiner"
 #  Used by Comfy Registry https://registry.comfy.org
 
 [tool.comfy]
-PublisherId = ""
-DisplayName = "ComfyUI-AIT"
+PublisherId = "vagr"
+DisplayName = "Image Combiner"
 Icon = ""
-includes = [] 
-# "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
+includes = ["__init__.py"]
+"requires-comfyui" = ">=1.0.0"
 
