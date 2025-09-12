@@ -1,0 +1,142 @@
+{
+    "1": {
+      "inputs": {
+        "model": "seedream-4-0-250828",
+        "prompt": "Create a single, original mythological Greek statue by fusing all the provided images into a harmonious, cohesive chimera. Blend the most distinctive features from each statue — such as facial expressions, body posture, drapery style, and symbolic elements — into a new divine being. The resulting figure should be anatomically balanced, stylistically consistent with classical Greek sculpture (Hellenistic period), and evoke a sense of ancient power and divine purpose. Include symbolic elements from each original statue (e.g., a lion’s mane from one, a serpent’s tail from another, a broken column from a third) integrated naturally into the new form. The lighting should be dramatic, as if illuminated by a setting sun, and the background should suggest a temple or sacred grove. The final image must feel like a lost masterpiece from antiquity — not a collage, but a unified, believable new creation.\n\nPlease delete preexisting watermaks and add \"XXX\" as watermark in the right bottom corner of the image.",
+        "size_preset": "2048x2048 (1:1)",
+        "width": 2048,
+        "height": 2048,
+        "sequential_image_generation": "disabled",
+        "max_images": 1,
+        "seed": 849967006,
+        "watermark": true,
+        "image": [
+          "43",
+          0
+        ]
+      },
+      "class_type": "ByteDanceSeedreamNode",
+      "_meta": {
+        "title": "ByteDance Seedream 4"
+      }
+    },
+    "2": {
+      "inputs": {
+        "image": "David-4.jpg"
+      },
+      "class_type": "LoadImage",
+      "_meta": {
+        "title": "Load Image"
+      }
+    },
+    "3": {
+      "inputs": {
+        "image": "Mercuri.png"
+      },
+      "class_type": "LoadImage",
+      "_meta": {
+        "title": "Load Image"
+      }
+    },
+    "12": {
+      "inputs": {
+        "filename_prefix": "Seedream_4_",
+        "images": [
+          "1",
+          0
+        ]
+      },
+      "class_type": "SaveImage",
+      "_meta": {
+        "title": "Save Image"
+      }
+    },
+    "14": {
+      "inputs": {
+        "image": "Artemis.jpg"
+      },
+      "class_type": "LoadImage",
+      "_meta": {
+        "title": "Load Image"
+      }
+    },
+    "15": {
+      "inputs": {
+        "image": "Socrates.jpg"
+      },
+      "class_type": "LoadImage",
+      "_meta": {
+        "title": "Load Image"
+      }
+    },
+    "20": {
+      "inputs": {
+        "prompt": "Create a single, original mythological Greek statue by fusing all the provided images into a harmonious, cohesive chimera. Blend the most distinctive features from each statue — such as facial expressions, body posture, drapery style, and symbolic elements — into a new divine being. The resulting figure should be anatomically balanced, stylistically consistent with classical Greek sculpture (Hellenistic period), and evoke a sense of ancient power and divine purpose. Include symbolic elements from each original statue (e.g., a lion’s mane from one, a serpent’s tail from another, a broken column from a third) integrated naturally into the new form. The lighting should be dramatic, as if illuminated by a setting sun, and the background should suggest a temple or sacred grove. The final image must feel like a lost masterpiece from antiquity — not a collage, but a unified, believable new creation.\n\nPlease delete preexisting watermaks and add \"XXX\" as watermark in the right bottom corner of the image.",
+        "model": "gemini-2.5-flash-image-preview",
+        "seed": 402072166333355,
+        "images": [
+          "43",
+          0
+        ]
+      },
+      "class_type": "GeminiImageNode",
+      "_meta": {
+        "title": "Google Gemini Image"
+      }
+    },
+    "21": {
+      "inputs": {
+        "filename_prefix": "Nano-Banana_",
+        "images": [
+          "20",
+          0
+        ]
+      },
+      "class_type": "SaveImage",
+      "_meta": {
+        "title": "Save Image"
+      }
+    },
+    "43": {
+      "inputs": {
+        "layout": "2x2_grid",
+        "spacing": 11,
+        "spacing_color": "white",
+        "preserve_dimensions": "disabled",
+        "grid_mode": "adjusted_size",
+        "filename_prefix": "stitched_image",
+        "image1": [
+          "3",
+          0
+        ],
+        "image2": [
+          "2",
+          0
+        ],
+        "image3": [
+          "15",
+          0
+        ],
+        "image4": [
+          "14",
+          0
+        ]
+      },
+      "class_type": "ImageStitcher",
+      "_meta": {
+        "title": "Image Stitcher"
+      }
+    },
+    "44": {
+      "inputs": {
+        "images": [
+          "43",
+          0
+        ]
+      },
+      "class_type": "PreviewImage",
+      "_meta": {
+        "title": "Preview Image"
+      }
+    }
+  }
