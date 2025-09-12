@@ -1,0 +1,5 @@
+---
+description: Conisider that I work with a version of ComfyUI in MacOS metal GPU. The overarching goal is to create new custom nodes that we want to utilize in ComfyUI.
+globs:
+alwaysApply: true
+---
